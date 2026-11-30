@@ -24,19 +24,11 @@
 | Campo | Preencha |
 |---|---|
 | **Nome do estudante** | Heitor França Barboza |
-<<<<<<< HEAD
 | **Curso / Módulo** | Sistema de Informação · 2º período |
 | **Unidade curricular** | Algoritmos e Programação — UnDB 2026.2 |
 | **Professor** | Rondineli Seba Salomão |
 | **App-base do meu CRUD** | Sistema de gerenciamento de tarefas, projetos e colaboradores (Membro, Projeto, Tarefa) |
 | **Link do meu repositório** | https://github.com/heitorbarboza08/crud-e-logbook-rondinelli |
-=======
-| **Curso / Módulo** | Sistema de Informação · 2º período_ |
-| **Unidade curricular** | Algoritmos e Programação — UnDB 2026.2 |
-| **Professor** | Rondineli Seba Salomão |
-| **App-base do meu CRUD** | Um sistema simples de gerenciamento de tarefas e projetos |
-| **Link do meu repositório** | https://github.com/heitorbarboza08/codigo-crud-rondinelli/blob/main/crud |
->>>>>>> b754231bd8512620dfb1b30e03c1c8cfd24a175c
 | **Dupla de revisão (Campo 05)** | Felipe Couto Lamar |
 | **Função neste ciclo** | _Autor do meu CRUD · Revisor do CRUD de um colega_ |
 
@@ -1281,13 +1273,11 @@ Apresentei a arquitetura e o desenvolvimento de um sistema CRUD de gestão de ta
 
 2. **Objeto(s) de conhecimento que a banca mais explorou:**
 
-Estruturas de dados e modelagem em Python (uso de dataclasses e Enum para tipagem e estados), manipulação de listas e programação funcional aplicada a relatórios (list comprehension, map, lambda e slicing), além da lógica de vinculação por IDs e integridade relacional em memória.
+Não houve banca pois a minha apresentação foi feita através de vídeo, e enviada para o prof. Rondineli através de e-mail.
 
 3. **Pergunta que mais me desafiou e como respondi:**
 
-Pergunta: Como garantir a integridade dos dados e evitar estados inválidos ou registros "órfãos" sem o uso de um banco de dados real?
-
-Resposta: Expliquei que, para evitar validações manuais complexas com múltiplos ifs aninhados, utilizei dataclasses para tipagem e Enums para restringir as tarefas apenas a estados pré-validados. Também destaquei que, embora o MVP utilize listas em memória sujeitas à volatilidade e à falta de exclusão em cascata, a lógica de vinculação via IDs sequenciais já foi estruturada espelhando a mecânica de bancos relacionais para facilitar a futura migração.
+Não houve pergunta pois a minha apresentação foi feita através de vídeo, e enviada para o prof. Rondineli através de e-mail.
 
 4. **O que levo deste semestre para o próximo módulo:**
 
